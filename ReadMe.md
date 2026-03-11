@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👋 Hi, I'm Harsha<br><br>💻 Developer interested in building mobile and web applications.<br>🚀 I enjoy learning new technologies and experimenting with different frameworks.<br><br>### 🛠️ Technologies I work with<br><br>* React<br>* Flutter<br>* Python<br>* Java<br>* Kotlin (learning)<br><br>### 🌱 Currently Learning<br><br>* Advanced Flutter<br>* Mobile & Android development<br><br>I like building projects that combine clean UI with practical functionality.<br>
+## 👋 Hi, I'm Harsha<br><br>💻 Developer interested in building mobile and web applications.<br>🚀 I enjoy learning new technologies and experimenting with different frameworks.<br><br> 🛠️ Technologies I work with<br><br>* React<br>* Flutter<br>* Python<br>* Java<br>* Kotlin (learning)<br><br> 🌱 Currently Learning<br><br>* Advanced Flutter<br>* Mobile & Android development<br><br>I like building projects that combine clean UI with practical functionality.<br>
 
 
 ## 🌐 Socials:
